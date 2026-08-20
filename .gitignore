@@ -1,0 +1,11 @@
+﻿# Compiled class files
+generated/*/bin/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Bob workspace state
+.bob/tmp/
